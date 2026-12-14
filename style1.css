@@ -1,0 +1,141 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 40px 16px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background: #f2f4f8;
+  color: #222;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  width: 100%;
+  max-width: 520px;
+  padding: 28px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  margin: 0 0 24px;
+  text-align: center;
+  color: #26344a;
+}
+
+.task-form {
+  display: flex;
+  gap: 10px;
+}
+
+.task-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px 14px;
+  border: 1px solid #ccd2dc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.task-form input:focus {
+  outline: 2px solid #8bb8ff;
+  border-color: #4385e8;
+}
+
+.task-form button {
+  width: 48px;
+  border: 0;
+  border-radius: 8px;
+  background: #4385e8;
+  color: white;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.task-form button:hover {
+  background: #286bd0;
+}
+
+.empty-message {
+  padding: 24px 0;
+  color: #858b95;
+  text-align: center;
+}
+
+.task-list {
+  margin: 18px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+  padding: 12px;
+  border: 1px solid #e2e5eb;
+  border-radius: 8px;
+}
+
+.task-text {
+  overflow-wrap: anywhere;
+}
+
+.task-item.completed .task-text {
+  color: #9298a2;
+  text-decoration: line-through;
+}
+
+.task-actions {
+  display: flex;
+  flex-shrink: 0;
+  gap: 8px;
+}
+
+.task-actions button {
+  padding: 7px 10px;
+  border: 0;
+  border-radius: 6px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.finish-button {
+  background: #28a36a;
+}
+
+.delete-button {
+  background: #e35454;
+}
+
+.task-summary {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #e5e7eb;
+  color: #555;
+}
+
+@media (max-width: 420px) {
+  .app {
+    padding: 20px 16px;
+  }
+
+  .task-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .task-actions {
+    align-self: flex-end;
+  }
+}
